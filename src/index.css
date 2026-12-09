@@ -1,0 +1,39 @@
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #faf7ff 0%, #f4f6ff 100%);
+  font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-mirror-500 text-white font-semibold px-6 py-3 rounded-xl hover:bg-mirror-600 active:bg-mirror-700 transition-colors duration-150 disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+  .btn-secondary {
+    @apply bg-white text-mirror-600 font-semibold px-6 py-3 rounded-xl border border-mirror-200 hover:bg-mirror-50 active:bg-mirror-100 transition-colors duration-150;
+  }
+  .card {
+    @apply bg-white rounded-2xl shadow-sm border border-gray-100;
+  }
+  .axis-bar {
+    @apply h-2 rounded-full bg-gray-100 overflow-hidden;
+  }
+  .axis-fill {
+    @apply h-full rounded-full transition-all duration-700 ease-out;
+  }
+}
